@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Technical_Assesment.props" />
-</Project>
